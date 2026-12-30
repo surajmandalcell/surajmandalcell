@@ -11,7 +11,7 @@ Life Patchnotes:
 
 ```diff
 - [Dec 26] Paused working on `eldweald`, my novel writing assistant 
-- (grounded, non hallucinating, it was supposed to put my thoughts into writing, talk to me, suggest fixes) 
+  (grounded, non hallucinating, it was supposed to put my thoughts into writing, talk to me, suggest fixes) 
 ```
 
 
