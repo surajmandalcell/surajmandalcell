@@ -5,6 +5,7 @@ Building [@SamHQ](https://github.com/samhqapp) , Writing Novel, Planting Flowers
 
 Life Patchnotes:
 ```diff
++ [Dec 26] Optimizing software factory for token efficiency, effort `medium` saves most atm
 + [Dec 26] Life update, finally believing in software factory, ecstatic
 + [Dec 26] Multi provider orchestration, combining power of Gemini, Codex, and Claude Code 
 ```
