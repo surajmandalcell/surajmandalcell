@@ -15,6 +15,7 @@ Life Patchnotes:
 ```diff
 - [Dec 26] Paused working on `eldweald`, my novel writing assistant (grounded, non -
 -          hallucinating, it was supposed to put my thoughts into writing, talk to me, suggest fixes) 
+- [Dec 26] Paused working on `Downhill Skating Pro`, my skate game for mobile
 ```
 
 
